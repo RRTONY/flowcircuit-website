@@ -10,6 +10,11 @@ import { useAuth } from "@/hooks/useAuth";
 import { useEffect, useState } from "react";
 import BlogBridge from '@/components/BlogBridge';
 
+// Held claims (Tony's claims review, #webmaster 2026-10-31, items B4 and B7): no source
+// is shown for the header stats or the ROI card figures, so they stay off the page until
+// a source is posted. The text is kept here, not deleted; set to true with a citation to restore.
+const SHOW_HELD_ROI_CLAIMS = false;
+
 const TIERS = [
   {
     name: "Explorer",
@@ -167,9 +172,14 @@ export default function Pricing() {
         </h1>
         <p className="text-lg text-muted-foreground leading-relaxed">
           Individual discovery is free. Team intelligence is where the real ROI lives.
-          Companies that align people to their natural operational energy see{" "}
-          <strong className="text-foreground">35% less friction cost</strong> and{" "}
-          <strong className="text-foreground">3x faster innovation cycles</strong>.
+          {SHOW_HELD_ROI_CLAIMS && (
+            <>
+              {" "}
+              Companies that align people to their natural operational energy see{" "}
+              <strong className="text-foreground">35% less friction cost</strong> and{" "}
+              <strong className="text-foreground">3x faster innovation cycles</strong>.
+            </>
+          )}
         </p>
       </section>
 
@@ -306,7 +316,8 @@ export default function Pricing() {
         </Card>
       </section>
 
-      {/* ROI Section */}
+      {/* ROI Section (held, see SHOW_HELD_ROI_CLAIMS) */}
+      {SHOW_HELD_ROI_CLAIMS && (
       <section className="max-w-4xl mx-auto px-4 mb-16">
         <Card className="bg-black text-white border-none overflow-hidden">
           <CardContent className="p-8 md:p-12">
@@ -345,6 +356,7 @@ export default function Pricing() {
           </CardContent>
         </Card>
       </section>
+      )}
 
       {/* FAQ */}
       <section className="max-w-3xl mx-auto px-4">
