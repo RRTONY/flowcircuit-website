@@ -125,11 +125,12 @@ export default function ScienceClient() {
                   </p>
                   <div className="pt-2 border-t border-gray-100">
                     <p className="text-sm text-gray-500 italic" style={{ textWrap: 'pretty' as any }}>
-                      "Personality trait consistency climbs from the college years into
-                      adulthood, reaching test-retest correlations around 0.74 by ages 50–70."
+                      "In a meta-analysis of 152 longitudinal studies and 3,217 test-retest
+                      correlations, trait consistency rose from .31 in childhood to .54 in the
+                      college years and .64 at age 30, then plateaued near .74 from about age 50."
                     </p>
                     <p className="text-xs text-gray-400 mt-1">
-                      — Roberts & DelVecchio, <em>Psychological Bulletin</em>, 2000 (
+                      — Roberts & DelVecchio, <em>Psychological Bulletin</em> 126(1), 3–25, 2000 (
                       <a href="https://pubmed.ncbi.nlm.nih.gov/10668348/" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600">source</a>
                       )
                     </p>
@@ -193,11 +194,11 @@ export default function ScienceClient() {
                   </p>
                   <div className="pt-2 border-t border-gray-100">
                     <p className="text-sm text-gray-500 italic" style={{ textWrap: 'pretty' as any }}>
-                      "The Apollo Syndrome: teams of the brightest individuals
-                      consistently finished last in team competitions."
+                      "In Belbin's Henley business games, teams built from the brightest
+                      individuals, his Apollo teams, most often finished sixth of eight."
                     </p>
                     <p className="text-xs text-gray-400 mt-1">
-                      — Meredith Belbin, <em>Management Teams</em>, 1981 (
+                      — Meredith Belbin, <em>Management Teams: Why They Succeed or Fail</em>, 1981, p. 20 (
                       <a href="https://www.belbin.com/resources/articles-directory/belbin-apollo-teams" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600">source</a>
                       )
                     </p>

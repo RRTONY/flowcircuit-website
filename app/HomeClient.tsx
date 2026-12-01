@@ -350,7 +350,7 @@ export default function HomeClient() {
                 <Link href="/soulprint" className="hover:text-white/70 transition-colors underline underline-offset-4">Soulprint</Link>
                 <Link href="/family" className="hover:text-white/70 transition-colors underline underline-offset-4">Family Circuit</Link>
                 <Link href="/consciousness" className="hover:text-white/70 transition-colors underline underline-offset-4">Consciousness</Link>
-                <Link href="/origin" className="hover:text-white/70 transition-colors underline underline-offset-4">Origin</Link>
+                <Link href="/origin-story" className="hover:text-white/70 transition-colors underline underline-offset-4">Origin</Link>
               </div>
             </CardContent>
           </Card>

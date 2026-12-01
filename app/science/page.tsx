@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import ScienceClient from "./ScienceClient";
-import { ClientOnly } from "@/components/ClientOnly";
 
 export const metadata: Metadata = {
   title: "The Science | Why Who You Are Matters More Than What You Know",
@@ -9,10 +8,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://flow.tonygreenberg.com/science" },
 };
 
+// Rendered on the server (no ClientOnly) so crawlers and link checkers get the
+// full text: the page only touches window/document inside click handlers.
 export default function Page() {
   return (
-    <ClientOnly>
-      <ScienceClient />
-    </ClientOnly>
+    <ScienceClient />
   );
 }
