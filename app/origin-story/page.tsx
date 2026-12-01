@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import OriginStoryClient from "./OriginStoryClient";
-import { ClientOnly } from "@/components/ClientOnly";
 
 export const metadata: Metadata = {
   title: "Origin Story | From the Z Process to The Flow Circuit",
@@ -9,10 +8,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://flow.tonygreenberg.com/origin-story" },
 };
 
+// Rendered on the server (no ClientOnly) so crawlers and link checkers get the
+// full text: the page only touches window/document inside click handlers.
 export default function Page() {
   return (
-    <ClientOnly>
-      <OriginStoryClient />
-    </ClientOnly>
+    <OriginStoryClient />
   );
 }
