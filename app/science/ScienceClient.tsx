@@ -13,6 +13,11 @@ import FrictionCostCalculator from "@/components/FrictionCostCalculator";
 import { useRouter } from "next/navigation";
 import BlogBridge from '@/components/BlogBridge';
 
+// Hidden (Tony's claims review item D9, Chit 2026-12-02): no white paper or open dataset exists,
+// "Download PDF" did nothing and the donate buttons went to tonygreenberg.com/donate, a 404.
+// The text is kept here; set to true once the PDF and a working donate page exist.
+const SHOW_PAPER_AND_DONATE = false;
+
 export default function ScienceClient() {
   const router = useRouter();
 
@@ -572,8 +577,9 @@ export default function ScienceClient() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════ */}
-      {/* WHITE PAPER DOWNLOAD                                      */}
+      {/* WHITE PAPER DOWNLOAD (hidden, see SHOW_PAPER_AND_DONATE)  */}
       {/* ═══════════════════════════════════════════════════════════ */}
+      {SHOW_PAPER_AND_DONATE && (<>
       <section className="container mx-auto px-4 mb-24 relative z-10">
         <div className="bg-black text-white rounded-3xl p-8 md:p-16 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/20 to-transparent" />
@@ -654,6 +660,7 @@ export default function ScienceClient() {
           </p>
         </div>
        </section>
+      </>)}
 
       <BlogBridge pageKey="science" />
     </div>
