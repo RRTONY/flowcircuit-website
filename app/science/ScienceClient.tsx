@@ -199,12 +199,14 @@ export default function ScienceClient() {
                   </p>
                   <div className="pt-2 border-t border-gray-100">
                     <p className="text-sm text-gray-500 italic" style={{ textWrap: 'pretty' as any }}>
-                      "In Belbin's Henley business games, teams built from the brightest
-                      individuals, his Apollo teams, most often finished sixth of eight."
+                      In Belbin's Henley business games, teams built from the brightest
+                      individuals, his Apollo teams, most often finished sixth of eight.
                     </p>
                     <p className="text-xs text-gray-400 mt-1">
-                      — Meredith Belbin, <em>Management Teams: Why They Succeed or Fail</em>, 1981, p. 20 (
-                      <a href="https://www.belbin.com/resources/articles-directory/belbin-apollo-teams" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600">source</a>
+                      {/* Summary, not a direct quote (no quote marks). Link goes to the 1981 book itself at p. 20;
+                          the old belbin.com article did not give the finishing positions (Darryl, 2026-12-03). */}
+                      Source: Meredith Belbin, <em>Management Teams: Why They Succeed or Fail</em>, 1981, p. 20 (
+                      <a href="https://archive.org/details/managementteamsw0000belb/page/20" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600">book, p. 20</a>
                       )
                     </p>
                   </div>
