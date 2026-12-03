@@ -10,7 +10,7 @@ import { useRouter } from "next/navigation";
 import {
   Eye, EyeOff, Users, Sparkles, Brain, Compass, Star, Moon,
   ChevronDown, ChevronUp, Shield, Flame, Heart, Zap,
-  Activity, Anchor, Radio, Lock, Unlock, AlertTriangle,
+  Activity, Anchor, Radio, Unlock, AlertTriangle,
   BookOpen, ExternalLink, TrendingUp, Award, Building2
 } from "lucide-react";
 import { toast } from "sonner";
@@ -367,24 +367,39 @@ export default function SoulPrintLayerClient({ assessmentId: assessmentIdProp }:
     );
   }
 
-  // No profile found
+  // No profile found. This page shows a person's own reading, so most visitors
+  // (including everyone arriving from the homepage "Go Deeper" link) land here.
+  // Explain what the layer is and give a next step instead of a bare lock screen.
   if (!profile || !soulprintData) {
     return (
       <div className="min-h-screen bg-[#0a0a0f] flex items-center justify-center p-6">
-        <div className="max-w-md text-center space-y-4">
-          <Lock className="w-12 h-12 text-white/20 mx-auto" />
-          <h2 className="text-xl font-bold text-white">No SoulPrint Reading Available</h2>
-          <p className="text-white/50 text-sm">
-            Complete your Flow Circuit assessment first, then connect your SoulPrint
-            to unlock the consciousness layer.
+        <div className="max-w-lg text-center space-y-5">
+          <Sparkles className="w-12 h-12 text-violet-400/70 mx-auto" />
+          <h1 className="text-2xl font-bold text-white">The Consciousness Layer</h1>
+          <p className="text-white/70">
+            An optional, deeper lens on who you are. It draws on Enneagram, Human Design,
+            Astrology and Numerology and sits alongside your Flow Circuit profile. It is
+            private, off by default, and only switched on with your consent.
           </p>
-          <Button
-            variant="outline"
-            className="border-white/10 text-white/60 hover:text-white"
-            onClick={() => router.push("/soulprint")}
-          >
-            Get Your SoulPrint
-          </Button>
+          <p className="text-white/50 text-sm">
+            Your reading appears here once you have taken the Flow Circuit assessment and
+            connected your SoulPrint.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
+            <Button
+              className="bg-violet-600 hover:bg-violet-500 text-white"
+              onClick={() => router.push("/assessment")}
+            >
+              Take the Assessment
+            </Button>
+            <Button
+              variant="outline"
+              className="border-white/10 text-white/70 hover:text-white"
+              onClick={() => router.push("/soulprint")}
+            >
+              Get Your SoulPrint
+            </Button>
+          </div>
         </div>
       </div>
     );
